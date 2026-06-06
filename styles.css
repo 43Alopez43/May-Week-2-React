@@ -47,16 +47,16 @@ body {
     margin-bottom: 8px;
 }
 
+/* Layout only — font-size lives on the two child spans so amount and period are independent */
 .card-price {
-    font-size: 20px;
-    color: rgba(38, 37, 30, 0.5);
     display: inline-flex;
     align-items: baseline;
+    gap: 2px;
 }
 
 .card-price-amount {
-    font-size: 22px;
-    font-weight: 400;
+    font-size: 24px;
+    font-weight: 600;
     color: rgba(38, 37, 30, 0.5);
 }
 
@@ -84,7 +84,7 @@ body {
     display: flex;
     align-items: center;
     margin-bottom: 8px;
-    font-size: 16px;
+    font-size: 14px;
     color: #26251e;
 }
 
